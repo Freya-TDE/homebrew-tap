@@ -1,8 +1,8 @@
 class FreyaTde < Formula
   desc "Visual development environment for Rust (RAD, Delphi/Lazarus style)"
   homepage "https://github.com/Freya-TDE/Freya-TDE"
-  url "https://github.com/Freya-TDE/Freya-TDE/releases/download/v0.4.0/freya-tde-0.4.0-macos-aarch64.tar.gz"
-  sha256 "fb1b50f31095c00a08b04ad6af9d2973a641b2cc7cb256bc04e90e182e86463f"
+  url "https://github.com/Freya-TDE/Freya-TDE/releases/download/v0.5.0/freya-tde-0.5.0-macos-aarch64.tar.gz"
+  sha256 "60de69f50a5546b20d3531a6fceaaffbc2ca0766e5f18164dfcd6956e23d7b7e"
   license any_of: ["MIT", "Apache-2.0"]
 
   # brew style sortiert alphabetisch, „arch“ zählt als Name.
